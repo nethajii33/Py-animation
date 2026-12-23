@@ -1,76 +1,113 @@
-# Py-animation
-<p align="center">
-  <a href="https://www.instagram.com/neutron.py/">
-    <img src="https://img.shields.io/static/v1?label=Instagram&message=%40neutron.py&color=E4405F&style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
+# Py-Animation (Python Animation Projects)
 
-📸 Instagram: "@neutron.py" (https://www.instagram.com/neutron.py/) ✨
-🐍 Py-Animation
-</p>Welcome to <strong>Py-Animation</strong> — my personal collection of creative Python animations, digital art, and visual experiments.
+A curated collection of creative Python animations and visual effects — 3D hearts, blooming roses, ASCII video art, particle butterflies, and more.
 
-I turn ideas, imagination, and lines of code into visually captivating experiences. From ASCII art to 3D animations, every project is an exploration of creativity through programming.
-
-✨ Follow <a href="https://www.instagram.com/neutron.py/">@neutron.py</a> for more original creations, animations, and coding experiments!
+> Original creator: **Biswajit Sahoo** (Instagram: [@neutron.py](https://www.instagram.com/neutron.py/))  
+> Original repo: https://github.com/Biswajit-sahoo-code/Py-animation  
+> This fork is maintained for easy setup, learning, and sharing.
 
 ---
 
-🚀 What's Inside?
+## What's inside
 
-- 💗 3D Hearts & Romantic Animations
-- 🌹 Procedural Flowers & Rose Animations
-- 👀 ASCII Art & Eye Animations
-- 🎨 Colourful Terminal Visualizations
-- 🎂 Birthday & Celebration Animations
-- 🌌 3D Visual Experiments
-- 🖥️ Creative Coding & Digital Art
+| Folder | What it does | Main file |
+|---|---|---|
+| `3D heart` | Neon 3D heart animation (pygame + OpenCV) | `neon_heart.py` |
+| `3d Rose` | Blooming particle rose (can export video) | `rose_vscode.py` / `rose_v6.py` |
+| `ASCII eyes` | Turns a video into live ASCII animation | `ascii_eyes.py` |
+| `Colour -eye` | Colour ASCII eye animation | `ascii_eye.py` |
+| `Colourful ASCII` | Colourful ASCII video renderer | `ascii_video_hd.py` |
+| `Couple-rose` | Couple rose animation | `rose_animation.py` |
+| `Glitter-butterfly` | 3D glitter butterfly particle animation | `main.py` |
+| `Gojo-drawing` | Terminal sketch/drawing effect | `gojo_terminal_sketch_color.py` |
+| `I-love-you-globe` | "I love you" globe animation (exports MP4) | `main.py` (see folder) |
+| `Love-you-heart` | 3D "I love you" heart with typed code panel | `main.py` (see folder) |
+| `PHOTO-ASCII` | Turn any photo into living ASCII particles | `main.py` (see folder) |
+| `B-day` | Birthday animation | `birthday_animation.py` |
 
-🛠️ Technologies
-
-Depending on the project, I work with:
-
-- Python
-- NumPy
-- Pygame
-- OpenCV
-- Matplotlib
-- OpenGL
-- Other Python Libraries
-
-🎨 Creative Philosophy
-
-- Turning simple ideas into extraordinary visuals.
-- Exploring the artistic side of programming.
-- Experimenting with animation, mathematics, and visual effects.
-- Creating original concepts rather than simply following trends.
-
-📜 Ownership & Credits
-
-- Original projects and implementations are credited to their respective creators.
-- Please provide proper attribution when sharing or recreating my original work.
-- Do not claim my original creations as your own.
-- Check individual project documentation for specific licensing and usage permissions.
-
-💡 Explore & Experiment
-
-1. Browse the project folders.
-2. Choose an animation.
-3. Check the requirements.
-4. Run the Python script.
-5. Experiment and bring your own ideas to life!
-
-⭐ Support
-
-If you enjoy my work, consider giving this repository a ⭐ star.
-
-Follow me on Instagram for new animations, creative experiments, and behind-the-scenes coding.
+> Note: Each project has its own dependencies. Use the `requirement.txt` / `Requirment.txt` inside the project folder.
 
 ---
 
-<p align="center">
-  <h3>One Creator. Countless Ideas. Endless Possibilities. 💜</h3>
-  <strong>Created with Python & Imagination.</strong>
-  <br/>
-  <strong>— NEUTRON.PY</strong>
-</p>
-✨ Follow [@neutron.py](https://www.instagram.com/neutron.py/) for more creative Python animations!
+## Quick start (Windows / Mac / Linux)
+
+### 1) Install prerequisites
+- **Python 3.9+** (recommended 3.10/3.11)
+  - Check: `python --version` (or `py --version` on Windows)
+- **pip** (comes with Python)
+- **FFmpeg** (only needed for projects that export `.mp4` video)
+  - Windows: `winget install ffmpeg`
+  - macOS: `brew install ffmpeg`
+  - Ubuntu/Debian: `sudo apt install ffmpeg`
+  - Check: `ffmpeg -version`
+
+### 2) Download this project
+**Option A (recommended):**
+```bash
+git clone https://github.com/nethajii33/Py-animation.git
+cd Py-animation
+```
+
+**Option B:** Click **Code → Download ZIP** on GitHub, then extract it.
+
+### 3) Pick an animation and install its requirements
+Example (3D Rose):
+```bash
+cd "3d Rose"
+pip install -r Requirment.txt
+python rose_vscode.py
+```
+
+Example (Neon 3D Heart):
+```bash
+cd "3D heart"
+pip install -r requirement.txt
+python neon_heart.py
+```
+
+Example (ASCII Eyes):
+```bash
+cd "ASCII eyes"
+pip install -r requirement.txt
+python ascii_eyes.py
+```
+
+### 4) Run
+Most projects run with:
+```bash
+python <script_name>.py
+```
+Some scripts support extra options like `--save`, `--png 200`, or `--fast` (check the project's README).
+
+---
+
+## Step-by-step guide (for beginners)
+See the full beginner-friendly guide here: **[SETUP_GUIDE.md](./SETUP_GUIDE.md)**
+
+---
+
+## Common issues & fixes
+
+- **`python` is not recognized** (Windows): reinstall Python and tick **"Add Python to PATH"**, then reopen terminal.
+- **`pip` not found**: try `python -m pip install -r requirement.txt`.
+- **ModuleNotFoundError (pygame/numpy/cv2 etc.)**: install that folder's requirements file first.
+- **FFmpeg not found / video not saving**: install FFmpeg and make sure `ffmpeg -version` works.
+- **Window opens then closes immediately**: run from a terminal so you can see the error message.
+- **Black window / slow performance**: close other heavy apps; try a `--fast` option if the script supports it.
+
+---
+
+## Make a video around this project (content idea)
+- Record the terminal + output window side-by-side.
+- Show: install → run command → final animation.
+- Use a short hook like: "I made this animation using Python".
+- For reel/short: pick `3D heart`, `3d Rose`, or `Glitter-butterfly` (most eye-catching).
+
+---
+
+## Credits & license
+- All original creative work belongs to **Biswajit Sahoo (@neutron.py)**.
+- Please keep attribution when sharing or remixing.
+- See [LICENCE](./LICENCE) for permissions and restrictions.
+
+If you like this project, support the original creator: https://www.instagram.com/neutron.py/
