@@ -110,25 +110,7 @@ python -m venv .venv
 
 ---
 
-## Make a video around this (Reel/Short idea)
 
-**Best picks:** `3d Rose`, `3D heart`, `Glitter-butterfly`
-
-**Simple 20–30s flow**
-1. Hook: “I made this animation using Python 🐍”
-2. Show terminal: install + run command
-3. Show the animation result
-4. CTA: “Comment `LINK` and I’ll send the GitHub repo”
-
-**Ready-to-use caption**
-Built this animation using Python 🐍✨  
-Comment “LINK” for the GitHub repo + setup steps.  
-#python #coding #animation #creativecoding #developer
-
-**Comment reply (when someone comments “LINK”)**
-Here’s the repo: https://github.com/nethajii33/Py-animation  
-Open a folder, install its `requirement.txt`, then run the `.py` file (steps in README).  
-Follow for more builds: https://www.instagram.com/nethajii33/
 
 ---
 
