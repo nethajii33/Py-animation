@@ -1,10 +1,10 @@
 # Py-Animation (Python Animation Projects)
 
-A curated collection of creative Python animations and visual effects — 3D hearts, blooming roses, ASCII video art, particle butterflies, and more.
+A curated collection of creative Python animations and visual effects — 3D hearts, blooming roses, ASCII video art, particle butterflies, and more. Perfect for learning Python visuals and creating reel/shorts content.
 
-> Original creator: **Biswajit Sahoo** (Instagram: [@neutron.py](https://www.instagram.com/neutron.py/))  
-> Original repo: https://github.com/Biswajit-sahoo-code/Py-animation  
-> This fork is maintained for easy setup, learning, and sharing.
+**Shared by:** Nethaji ([@nethajii33](https://www.instagram.com/nethajii33/)) — AI Builder & 7× Winner  
+**Portfolio:** https://nethajii33.vercel.app  
+**Original project by:** Biswajit Sahoo ([@neutron.py](https://www.instagram.com/neutron.py/)) — https://github.com/Biswajit-sahoo-code/Py-animation
 
 ---
 
@@ -25,7 +25,7 @@ A curated collection of creative Python animations and visual effects — 3D hea
 | `PHOTO-ASCII` | Turn any photo into living ASCII particles | `main.py` (see folder) |
 | `B-day` | Birthday animation | `birthday_animation.py` |
 
-> Note: Each project has its own dependencies. Use the `requirement.txt` / `Requirment.txt` inside the project folder.
+> Each project has its own dependencies. Use the `requirement.txt` / `Requirment.txt` inside the project folder.
 
 ---
 
@@ -41,14 +41,13 @@ A curated collection of creative Python animations and visual effects — 3D hea
   - Ubuntu/Debian: `sudo apt install ffmpeg`
   - Check: `ffmpeg -version`
 
-### 2) Download this project
-**Option A (recommended):**
+### 2) Clone this repo
 ```bash
 git clone https://github.com/nethajii33/Py-animation.git
 cd Py-animation
 ```
 
-**Option B:** Click **Code → Download ZIP** on GitHub, then extract it.
+Or click **Code → Download ZIP** and extract it.
 
 ### 3) Pick an animation and install its requirements
 Example (3D Rose):
@@ -77,12 +76,26 @@ Most projects run with:
 ```bash
 python <script_name>.py
 ```
-Some scripts support extra options like `--save`, `--png 200`, or `--fast` (check the project's README).
+Some scripts support extra options like `--save`, `--png 200`, or `--fast` (check the project folder README if present).
 
 ---
 
-## Step-by-step guide (for beginners)
-See the full beginner-friendly guide here: **[SETUP_GUIDE.md](./SETUP_GUIDE.md)**
+## Step-by-step (beginner friendly)
+
+1. **Install Python** (tick “Add Python to PATH” on Windows).
+2. **Install FFmpeg** if you want to export MP4 videos.
+3. **Clone / download** this repository.
+4. **Open terminal** inside the project folder you want (e.g. `3D heart`).
+5. **Install dependencies**: `pip install -r requirement.txt` (or the file name in that folder).
+6. **Run the script**: `python neon_heart.py` (or the script in that folder).
+7. **Record** the window for your reel/short if you want to post it.
+
+Tip (optional): use a virtual environment
+```bash
+python -m venv .venv
+# Windows: .\.venv\Scripts\activate
+# Mac/Linux: source .venv/bin/activate
+```
 
 ---
 
@@ -97,17 +110,33 @@ See the full beginner-friendly guide here: **[SETUP_GUIDE.md](./SETUP_GUIDE.md)*
 
 ---
 
-## Make a video around this project (content idea)
-- Record the terminal + output window side-by-side.
-- Show: install → run command → final animation.
-- Use a short hook like: "I made this animation using Python".
-- For reel/short: pick `3D heart`, `3d Rose`, or `Glitter-butterfly` (most eye-catching).
+## Make a video around this (Reel/Short idea)
+
+**Best picks:** `3d Rose`, `3D heart`, `Glitter-butterfly`
+
+**Simple 20–30s flow**
+1. Hook: “I made this animation using Python 🐍”
+2. Show terminal: install + run command
+3. Show the animation result
+4. CTA: “Comment `LINK` and I’ll send the GitHub repo”
+
+**Ready-to-use caption**
+Built this animation using Python 🐍✨  
+Comment “LINK” for the GitHub repo + setup steps.  
+#python #coding #animation #creativecoding #developer
+
+**Comment reply (when someone comments “LINK”)**
+Here’s the repo: https://github.com/nethajii33/Py-animation  
+Open a folder, install its `requirement.txt`, then run the `.py` file (steps in README).  
+Follow for more builds: https://www.instagram.com/nethajii33/
 
 ---
 
 ## Credits & license
-- All original creative work belongs to **Biswajit Sahoo (@neutron.py)**.
-- Please keep attribution when sharing or remixing.
-- See [LICENCE](./LICENCE) for permissions and restrictions.
+- Original project and animations by **Biswajit Sahoo** ([@neutron.py](https://www.instagram.com/neutron.py/)). Source: https://github.com/Biswajit-sahoo-code/Py-animation
+- Please respect the original license included in this repository: [LICENCE](./LICENCE).
 
-If you like this project, support the original creator: https://www.instagram.com/neutron.py/
+## Connect (Nethaji / nethajii33)
+- Instagram: https://www.instagram.com/nethajii33/
+- Portfolio: https://nethajii33.vercel.app
+- GitHub: https://github.com/nethajii33
